@@ -1,0 +1,14 @@
+US field,Test,Affected %,Affected pairs,Complete pairs,Shared SI values,Example in published units,SI field,US label,SI label
+LBXSCA,Total Calcium,100.0,6362,6362,11,9.4 and 9.5 both map to 2.4,LBDSCASI,Total Calcium (mg/dL),Total Calcium (mmol/L)
+LBXSIR,Iron,99.91,6358,6364,41,70 and 71 both map to 13,LBDSIRSI,"Iron, refrigerated serum (µg/dL)","Iron, refrigerated serum (umol/L)"
+LBXSGL,Glucose,99.87,6349,6357,21,82 and 83 both map to 5,LBDSGLSI,"Glucose, refrigerated serum (mg/dL)","Glucose, refrigerated serum (mmol/L)"
+LBXSAL,Albumin,0.0,0,6366,0,None observed,LBDSALSI,"Albumin, refrigerated serum (g/dL)","Albumin, refrigerated serum (g/L)"
+LBXSBU,Blood Urea Nitrogen,0.0,0,6326,0,None observed,LBDSBUSI,Blood Urea Nitrogen (mg/dL),Blood Urea Nitrogen (mmol/L)
+LBXSCH,Cholesterol,0.0,0,6328,0,None observed,LBDSCHSI,"Cholesterol, refrigerated serum (mg/dL)","Cholesterol, refrigerated serum (mmol/L)"
+LBXSCR,Creatinine,0.0,0,6326,0,None observed,LBDSCRSI,"Creatinine, refrigerated serum (mg/dL)","Creatinine, refrigerated serum (umol/L)"
+LBXSGB,Globulin,0.0,0,6364,0,None observed,LBDSGBSI,Globulin (g/dL),Globulin (g/L)
+LBXSPH,Phosphorus,0.0,0,6322,0,None observed,LBDSPHSI,Phosphorus (mg/dL),Phosphorus (mmol/L)
+LBXSTB,Total Bilirubin,0.0,0,6193,0,None observed,LBDSTBSI,Total Bilirubin (mg/dL),Total Bilirubin (umol/L)
+LBXSTP,Total Protein,0.0,0,6364,0,None observed,LBDSTPSI,Total Protein (g/dL),Total Protein (g/L)
+LBXSTR,Triglycerides,0.0,0,6359,0,None observed,LBDSTRSI,"Triglycerides, refrig serum (mg/dL)","Triglycerides, refrig serum (mmol/L)"
+LBXSUA,Uric acid,0.0,0,6329,0,None observed,LBDSUASI,Uric acid (mg/dL),Uric acid (umol/L)
